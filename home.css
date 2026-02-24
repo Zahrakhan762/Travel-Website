@@ -1,0 +1,256 @@
+.navbar-nav .nav-link {
+    color: black !important;
+}
+.navbar-nav .nav-link:hover {
+    color:#17a2b8!important; 
+}
+.carousel-item  img{
+    height:85vh;
+}
+.carousel-caption {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  bottom: auto;
+  right: auto;
+  position: absolute;
+  text-align: center;
+  color:white;
+}
+.carousel-caption h3{
+    font-family: "Nothing You Could Do", cursive;
+    font-size: 100px;
+    font-style: italic;
+}
+.carousel-caption p{
+    font-family: Rubik sans-serif;
+    font-size: 18px;
+ }
+.btn{
+    background: #1EC6B6;
+    color: #fff;
+    padding: 16px 41px;
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: orangered;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+  background-color: black;
+  border-color: white;
+}
+.bgcolor{
+        background: #040E27;
+            padding: 50px 0;
+}
+.myinput {
+  background-color: transparent;
+  color: white;
+  height:50px;
+  width:100%;
+}
+
+.myinput::placeholder {
+  color: white;
+}
+
+.myinput:focus {
+  background-color: transparent;
+  color: white;
+  border-color: white;
+  box-shadow: none;
+  outline: none;
+}
+.searchbtn{
+background: #FF4A52;
+    padding: 13px;
+        font-family: "Rubik", sans-serif;
+            font-size: 16px;
+                border-radius: 5px;
+                width:60%;
+}
+.searchbtn:hover{
+    background: #1EC6B6;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+.first h3{
+  font-size: 38px;
+   font-family: "Rubik", sans-serif;
+}
+.first p{
+  color:RGB(122, 131, 139);
+   font-family: "Rubik", sans-serif;
+   font-size: 16px;
+}
+.popular {
+  position: relative;
+}
+
+.popular img {
+  position: relative;
+  width: 100%;
+  transition: transform 0.7s ease;
+  border-radius: 5px;
+  filter: brightness(60%);
+  height:290px;
+}
+.popular:hover img { 
+  transform: translateY(-20px); 
+}
+.content p, .content a {
+  display: inline-block;
+  margin: 0;
+}
+
+.content {
+  position: absolute;
+  bottom: 30px;
+  left: 40px;
+  display: flex;
+  align-items: center;
+}
+.content p{
+  color:white;
+  font-size: 22px;
+  font-family: "Rubik", sans-serif;
+}
+.content a{
+    background: #1EC6B6;
+    font-size: 12px;
+    border-radius: 30px;
+    padding: 5px 12px; 
+    color: #fff;
+    margin-left: 10px;
+    text-decoration: none;
+}
+.content p:hover{
+color:orangered;
+}
+.content a:hover{
+background-color:orangered;
+}
+.paraglide {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.paraglide img {
+  position: absolute;
+  height: 250px;
+  object-fit: cover;
+  filter: brightness(50%);
+}
+
+.container-fluid {
+  position: relative;
+}
+
+.text {
+  color: white;
+}
+
+.mid h4 {
+  font-size: 24px;
+  font-family: "Rubik", sans-serif;
+
+}
+.mid p {
+  font-size: 16px;
+  font-family: "Rubik", sans-serif;
+}
+.form input.form-control {
+  width: 100%;
+  max-width: 50%;
+  height:50px;
+}
+.btn2 {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding: 0 25px; 
+  background-color: orangered;
+  color:white;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: "Rubik", sans-serif;
+  border:0;
+}
+.btn2:hover{
+  background-color: #1EC6B6;;
+}
+
+.price{
+  background: #1EC6B6;
+  padding: 7px 18px 4px 18px;
+  top: 20px;
+    left: 20px;
+    border-radius: 18px;
+    color: #fff;
+    font-size: 16px;
+    border:none;
+    font-family: "Rubik", sans-serif;
+}
+.price:hover{
+  background-color: orangered;
+}
+.card-body h5{
+  font-size: 22px;
+  font-family: "Rubik", sans-serif;
+}
+.card-body h5:hover{
+  color:orangered;
+}
+.card-body p{
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+}
+.card-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.stars{
+  font-size: 12px;
+    color: #FDAE5C;
+}
+.review{
+  font-size: 14px;
+  font-family: "Rubik", sans-serif;
+}
+
+.card-duration {
+  font-size: 14px;
+    font-family: "Rubik", sans-serif;
+}
+.btnlast{
+    background-color: orangered;
+    color: white;
+    padding: 13px 39px;
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+    border:none;
+    border-radius: 5px;
+}
+.btnlast:hover{
+   background: #1EC6B6;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .carousel-caption h3 {
+    font-size:50px;
+  }
+}

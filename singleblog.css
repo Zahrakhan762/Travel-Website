@@ -1,0 +1,291 @@
+.navbar-nav .nav-link {
+    color: black !important;
+}
+.navbar-nav .nav-link:hover {
+    color:#17a2b8!important; 
+}
+.header {
+    position: relative; 
+    height: 500px; 
+}
+
+.header img {
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    filter: brightness(50%);
+}
+
+.text {
+    height: 100%; 
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text h3 {
+    font-family: "Nothing You Could Do", cursive;
+    font-size: 80px;
+    font-style: italic;
+}
+.text p{
+    font-size: 18px;
+    font-family: Rubik sans-serif;
+}
+.card-body a{
+      font-size: 24px;
+      font-family: "Rubik", sans-serif;
+    color: #001D38;
+    text-decoration: none;
+    font-weight: bold;
+}
+.card-body a:hover{
+    color:orangered;
+}
+.card-body p{
+    font-size: 16px;
+    color: #7A838B;
+    font-family: "Rubik", sans-serif;
+}
+.date{
+    background-color: rgba(255, 74, 82, 0.996);
+        padding: 7px 30px 1px;
+            border-radius: 5px;
+            left:5%;
+            top:85%;
+            transform: translateY(-10%);
+}
+.date:hover {
+  background-color: transparent;
+}
+
+.date a{
+     text-decoration: none;
+    color:white;
+}
+.date h3{
+     font-size: 30px;
+      font-family: "Rubik", sans-serif;
+      font-weight: bold;
+}
+.date p{
+     font-size: 18px;
+        font-family: "Rubik", sans-serif;
+}
+.date:hover a h3,
+.date:hover a p {
+  color: orangered !important;
+}
+.info li a{
+    color: #666666;
+    font-size: 14px;
+}
+.bg{
+    background-color: #fbf9ff;
+}
+
+.btn1{
+    background-color: #1ec6b6;
+    color:white;
+    border:none;
+        padding: 14px 44px;
+    font-family: "Rubik", sans-serif;
+    font-size: 14px;
+}
+.btn1:hover{
+    background-color:orangered;
+}
+.cat{
+    font-size: 20px;
+        font-family: "Rubik", sans-serif;
+        font-weight: bold;
+}
+.line{
+    height:1px;
+    width:100%;
+    background-color:#cbc7d3;
+}
+.links a{
+    text-decoration: none;
+    color:#7e7d82;
+     font-family: "Rubik", sans-serif;
+    font-size: 16px;
+}
+.links a:hover{
+    color:orangered;
+}
+.card-img-top{
+    height:370px;
+    object-fit: cover;
+}
+.grey {
+    background-color: rgba(130, 139, 178, 0.1);
+    padding: 30px;         
+    
+}
+
+.white-box {
+    background-color:white;
+    padding: 20px;
+    border-left: 4px solid #888888;
+}
+.white-box p {
+    font-style: italic;
+    font-size: 16px;
+color:RGB(136, 136, 136);
+font-family: "Rubik", sans-serif;
+    line-height: 1.733;
+}
+.para{   
+color:RGB(122, 131, 139);
+font-size: 15px;
+font-family: "Rubik", sans-serif;
+ line-height: 1.733;
+}
+.line2{
+    height:1px;
+    width:100%;
+    background-color:#cdc4c4;
+}
+.icon{
+    color:#7A838B;
+    font-size: 14px;
+    font-family: "Rubik", sans-serif;
+}
+
+.media a h3{
+     font-size: 16px;
+        font-family: "Rubik", sans-serif;
+        font-weight: bold;
+}
+.media a {
+  text-decoration: none !important;
+  color: black;
+}
+.media p{
+ font-size: 14px;   
+color:RGB(122, 131, 139);
+ font-family: "Rubik", sans-serif;
+}
+.media a h3:hover{
+    color:orangered;
+}
+.lil img:hover{
+    filter:brightness(70%);
+}
+.hover-icon {
+  position: absolute;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+  color: white;
+  font-size: 24px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.lil:hover .hover-icon {
+  opacity: 1;
+}
+.hover-icon:hover{
+    color:orangered;
+}
+.right-icon {
+  left: auto;
+  right: 40px;
+}
+.short {
+  width: 80px;
+  height: 80px;
+}
+
+.short img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.list li a{
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid #eeeeee;
+    background: #fff;
+    padding: 4px 20px;
+    font-size: 13px;
+   color: #666666;
+   font-family: "Rubik", sans-serif;
+}
+.list li a:hover{
+    background-color: orangered;
+    color:white;
+}
+.or{
+    font-size: 18px;
+     font-family: "Rubik", sans-serif;
+     color:black;
+     line-height: 1.8;
+     font-weight: bold;
+}
+.or:hover{
+    color:orangered;
+}
+.and{
+   color: #7A838B;
+   font-size: 16px;
+        font-family: "Rubik", sans-serif;
+}
+.round h4{
+    font-size: 16px;
+       font-family: "Rubik", sans-serif;
+       font-weight: bold;
+}
+.round p{
+    color:#7A838B;
+     font-family: "Rubik", sans-serif;
+     font-size: 16px;
+}
+.last img{
+    height:100px;
+    width:100px;
+    
+}
+.bg2{
+    background-color: #fbf9ff;
+    height:200px;
+}
+
+.end h4{
+    font-size: 18px;
+     font-family: "Rubik", sans-serif;
+     font-weight: bold;
+}
+.comment p{
+    color:#777777;
+    font-size: 15px;
+     font-family: "Rubik", sans-serif;
+}
+.comment a{
+    color:#5e5c5c;
+     font-size: 15px;
+     font-family: "Rubik", sans-serif;
+     font-weight: bold;
+}
+.comment a:hover{
+color:orangered;
+}
+.comment span{
+    color:#999999;
+    font-size: 16px;
+    font-family: "Rubik", sans-serif;
+}
+.comment button{
+    color:#666666;
+     font-size: 14px;
+    font-family: "Rubik", sans-serif;
+    border:none;
+}
+.comment button:hover{
+    color:orangered;
+}
+input.form-control {
+   padding: 10px 44px;
+}
