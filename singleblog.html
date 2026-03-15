@@ -1,439 +1,565 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Single Blog</title>
-    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="singleblog.css">
-    <link rel="stylesheet" href="assets/fontawesome/fontAwesome/css/all.css">
-</head>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="singleblog.css" />
+    <link rel="stylesheet" href="assets/fontawesome/fontAwesome/css/all.css" />
+  </head>
 
-<body>
+  <body>
     <nav class="navbar navbar-expand-lg navbar-light py-4 px-lg-5">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="home.html">
-                <i class="fa-regular fa-clock me-2 text-danger fs-3"></i>
-                <span class="fs-3">Travelo</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-between fw-semibold" id="navbarContent">
-                <ul class="navbar-nav gap-lg-3 ms-lg-5">
-                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Pages</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="DestinationDetails.html">Destination Details</a></li>
-                            <li><a class="dropdown-item" href="#">Element</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Blog</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
-                            <li><a class="dropdown-item active" href="singleblog.html">Single Blog</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
-                <div class="d-flex align-items-center flex-wrap gap-3">
-                    <div class="d-flex align-items-center fw-semibold me-lg-4">
-                        <i class="fa-solid fa-phone text-danger me-2"></i>
-                        <a href="#" class="text-decoration-none text-dark">92(32834578932)</a>
-                    </div>
-                    <a href="#" class="text-secondary"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" class="text-secondary"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="text-secondary"><i class="fab fa-facebook"></i></a>
-                    <a href="#" class="text-secondary"><i class="fab fa-google-plus-g"></i></a>
-                    <a href="#" class="text-white bg-danger px-3 py-2" style="border-radius: 6px;">
-                        <i class="fas fa-search"></i>
-                    </a>
-                </div>
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <i class="fa-regular fa-clock me-2 text-danger fs-3"></i>
+          <span class="fs-3">Travelo</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between fw-semibold"
+          id="navbarContent"
+        >
+          <ul class="navbar-nav gap-lg-3 ms-lg-5">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="destination.html">Destination</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                >Pages</a
+              >
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="DestinationDetails.html"
+                    >Destination Details</a
+                  >
+                </li>
+                <li><a class="dropdown-item" href="#">Element</a></li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+                >Blog</a
+              >
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                <li>
+                  <a class="dropdown-item active" href="singleblog.html"
+                    >Single Blog</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center flex-wrap gap-3">
+            <div class="d-flex align-items-center fw-semibold me-lg-4">
+              <i class="fa-solid fa-phone text-danger me-2"></i>
+              <a href="#" class="text-decoration-none text-dark"
+                >92(32834578932)</a
+              >
             </div>
+            <a href="#" class="text-secondary"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+            <a href="#" class="text-secondary"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-secondary"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="#" class="text-secondary"
+              ><i class="fab fa-google-plus-g"></i
+            ></a>
+            <a
+              href="#"
+              class="text-white bg-danger px-3 py-2"
+              style="border-radius: 6px"
+            >
+              <i class="fas fa-search"></i>
+            </a>
+          </div>
         </div>
+      </div>
     </nav>
     <div class="container-fluid p-0 overflow-hidden">
-        <div class="row">
-            <div class="col-lg-12 header">
-                <img src="imgs/in.jpg" class="img-fluid w-100">
-                <div class="text text-white">
-                    <div class="d-flex flex-column">
-                        <h3>Single Blog</h3>
-                        <p class="text-center">Pixel Perfect Design With Awesome Contents</p>
-                    </div>
-                </div>
+      <div class="row">
+        <div class="col-lg-12 header">
+          <img src="imgs/in.jpg" class="img-fluid w-100" />
+          <div class="text text-white">
+            <div class="d-flex flex-column">
+              <h3>Single Blog</h3>
+              <p class="text-center">
+                Pixel Perfect Design With Awesome Contents
+              </p>
             </div>
+          </div>
         </div>
+      </div>
     </div>
     <div class="container pt-5 pb-1 px-5 mt-5">
-        <div class="row g-4">
-            <div class="col-lg-8">
-                <div class="card">
-                    <div class="position-relative">
-                        <img class="card-img-top img-fluid w-100 rounded-0" src="imgs/b2.jpg" alt="Card image">
-                        <div class="date position-absolute">
-                            <a href="#">
-                                <h3>15</h3>
-                                <p>Jan</p>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="card-body mt-5 ms-2">
-                        <a href="#">Google inks pact for new 35-storey office</a>
-                        <p>That dominion stars lights dominion divide years for fourth have don't stars is that
-                            he earth it first without heaven in place seed it second morning saying.</p>
-                        <ul class="list-unstyled d-flex info gap-4">
-                            <li>
-                                <a href="#">
-                                    <i class="fa-solid fa-person me-2"></i>
-                                    <span>Travel, Lifestyle</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="#">
-                                    <i class="fa-solid fa-comment me-2"></i>
-                                    <span>03 Comments</span>
-                                </a>
-                            </li>
-                        </ul>
-                        <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why
-                            you should have to spend money on boot camp when you can get the MCSE
-                            study materials yourself at a fraction of the camp price. However, who has the willpower</p>
-                        <p>MCSE boot camps have its supporters and its detractors. Some people do not understand why you
-                            should
-                            have to spend money on boot camp when you can get the MCSE study materials
-                            yourself at a fraction of the camp price. However,
-                            who has the willpower to actually sit through a self-imposed MCSE training. who has the
-                            willpower to actually</p>
-                    </div>
-                </div>
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="card">
+            <div class="position-relative">
+              <img
+                class="card-img-top img-fluid w-100 rounded-0"
+                src="imgs/b2.jpg"
+                alt="Card image"
+              />
+              <div class="date position-absolute">
+                <a href="#">
+                  <h3>15</h3>
+                  <p>Jan</p>
+                </a>
+              </div>
             </div>
-            <div class="col-lg-4">
-                <div class="rightside bg py-5">
-                    <div class="first">
-                        <form action="#">
-                            <div style="width: 80%; margin: auto;">
-                                <div class="position-relative mb-3">
-                                    <input type="text" class="form-control" placeholder="Search Keyword">
-                                    <i
-                                        class="fa-solid fa-magnifying-glass position-absolute top-50 end-0 translate-middle-y me-3 text-muted"></i>
-                                </div>
-                                <button class="btn1 w-100" type="button">SEARCH</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-                <div class="rightside bg mt-5 py-5">
-                    <div class="first">
-                        <form action="#">
-                            <div style="width: 80%; margin: auto;">
-                                <h4 class="cat">Category</h4>
-                                <div class="line mt-3"></div>
-                                <div class="links mt-4">
-                                    <a href="#">Restaurant Food(37)</a>
-                                    <div class="line mt-3"></div>
-                                    <a href="#" class="d-block mt-3">Travel news(10)</a>
-                                    <div class="line mt-3"></div>
-                                    <a href="#" class="d-block mt-3">Modern Technology(03)</a>
-                                    <div class="line mt-3"></div>
-                                    <a href="#" class="d-block mt-3">Product(11)</a>
-                                    <div class="line mt-3"></div>
-                                    <a href="#" class="d-block mt-3">Inspiration(21)</a>
-                                    <div class="line mt-3"></div>
-                                    <a href="#" class="d-block mt-3">Health Care (21)09</a>
-                                    <div class="line mt-3"></div>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
+            <div class="card-body mt-5 ms-2">
+              <a href="#">Google inks pact for new 35-storey office</a>
+              <p>
+                That dominion stars lights dominion divide years for fourth have
+                don't stars is that he earth it first without heaven in place
+                seed it second morning saying.
+              </p>
+              <ul class="list-unstyled d-flex info gap-4">
+                <li>
+                  <a href="#">
+                    <i class="fa-solid fa-person me-2"></i>
+                    <span>Travel, Lifestyle</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    <i class="fa-solid fa-comment me-2"></i>
+                    <span>03 Comments</span>
+                  </a>
+                </li>
+              </ul>
+              <p>
+                MCSE boot camps have its supporters and its detractors. Some
+                people do not understand why you should have to spend money on
+                boot camp when you can get the MCSE study materials yourself at
+                a fraction of the camp price. However, who has the willpower
+              </p>
+              <p>
+                MCSE boot camps have its supporters and its detractors. Some
+                people do not understand why you should have to spend money on
+                boot camp when you can get the MCSE study materials yourself at
+                a fraction of the camp price. However, who has the willpower to
+                actually sit through a self-imposed MCSE training. who has the
+                willpower to actually
+              </p>
             </div>
+          </div>
         </div>
+        <div class="col-lg-4">
+          <div class="rightside bg py-5">
+            <div class="first">
+              <form action="#">
+                <div style="width: 80%; margin: auto">
+                  <div class="position-relative mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="Search Keyword"
+                    />
+                    <i
+                      class="fa-solid fa-magnifying-glass position-absolute top-50 end-0 translate-middle-y me-3 text-muted"
+                    ></i>
+                  </div>
+                  <button class="btn1 w-100" type="button">SEARCH</button>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="rightside bg mt-5 py-5">
+            <div class="first">
+              <form action="#">
+                <div style="width: 80%; margin: auto">
+                  <h4 class="cat">Category</h4>
+                  <div class="line mt-3"></div>
+                  <div class="links mt-4">
+                    <a href="#">Restaurant Food(37)</a>
+                    <div class="line mt-3"></div>
+                    <a href="#" class="d-block mt-3">Travel news(10)</a>
+                    <div class="line mt-3"></div>
+                    <a href="#" class="d-block mt-3">Modern Technology(03)</a>
+                    <div class="line mt-3"></div>
+                    <a href="#" class="d-block mt-3">Product(11)</a>
+                    <div class="line mt-3"></div>
+                    <a href="#" class="d-block mt-3">Inspiration(21)</a>
+                    <div class="line mt-3"></div>
+                    <a href="#" class="d-block mt-3">Health Care (21)09</a>
+                    <div class="line mt-3"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="container py-5 px-5">
-        <div class="row">
-            <div class="col-lg-8">
-                <div class="grey">
-                    <div class="white-box">
-                        <p>
-                            MCSE boot camps have its supporters and its detractors. Some people do not understand why
-                            you should have to
-                            spend money on boot camp when you can get the MCSE study materials yourself at a fraction of
-                            the camp price.
-                            However, who has the willpower to actually sit through a self-imposed MCSE training.
-                        </p>
-                    </div>
-                </div>
-                <p class="mt-4 para">MCSE boot camps have its supporters and its detractors. Some people do not
-                    understand
-                    why you should have to spend money on boot camp
-                    when you can get the MCSE study materials yourself at a fraction of the
-                    camp price. However, who has the willpower</p>
-                <p class="para">
-                    MCSE boot camps have its supporters and its detractors. Some people do not understand why you should
-                    have to spend money
-                    on boot camp when you can get the MCSE study materials yourself at a fraction of the camp price.
-                    However, who has
-                    the willpower to actually sit through a self-imposed MCSE training. who has the willpower to
-                    actually</p>
-                <div class="line2"></div>
-                <div class="mt-3 d-flex align-items-center justify-content-between icon">
-                    <div class="d-flex align-items-center">
-                        <i class="fa-solid fa-heart"></i>
-                        <span class="ms-3">Lily and 4 people like this</span>
-                    </div>
-                    <div class="d-flex gap-3">
-                        <i class="fa-brands fa-facebook"></i>
-                        <i class="fa-brands fa-twitter"></i>
-                        <i class="fa-solid fa-globe"></i>
-                        <i class="fa-brands fa-youtube"></i>
-                    </div>
-                </div>
+      <div class="row">
+        <div class="col-lg-8">
+          <div class="grey">
+            <div class="white-box">
+              <p>
+                MCSE boot camps have its supporters and its detractors. Some
+                people do not understand why you should have to spend money on
+                boot camp when you can get the MCSE study materials yourself at
+                a fraction of the camp price. However, who has the willpower to
+                actually sit through a self-imposed MCSE training.
+              </p>
             </div>
-            <div class="col-lg-4">
-                <div class="rightside bg py-3">
-                    <div class="first">
-                        <div style="width: 80%; margin: auto;">
-                            <h4 class="cat">Recent Post</h4>
-                            <div class="line mt-3"></div>
-                            <div class="media mt-4 d-flex g-2">
-                                <img src="imgs/s1.jpg" class="img-fluid" style="height:75px;">
-                                <div class="ms-3 mt-3">
-                                    <a href="#">
-                                        <h3>From life was you fish...</h3>
-                                    </a>
-                                    <p>January 12, 2019</p>
-                                </div>
-                            </div>
-                            <div class="media mt-4 d-flex g-2">
-                                <img src="imgs/s2.png" class="img-fluid" style="height:75px;">
-                                <div class="ms-3 mt-3">
-                                    <a href="#">
-                                        <h3>The Amazing Hubble</h3>
-                                    </a>
-                                    <p>02 Hours ago</p>
-                                </div>
-                            </div>
-                            <div class="media mt-4 d-flex g-2">
-                                <img src="imgs/s3.jpg" class="img-fluid" style="height:75px;">
-                                <div class="ms-3 mt-3">
-                                    <a href="#">
-                                        <h3>Astronomy Or Astrology</h3>
-                                    </a>
-                                    <p>02 Hours ago</p>
-                                </div>
-                            </div>
-                            <div class="media mt-4 d-flex g-2">
-                                <img src="imgs/s4.jpg" class="img-fluid" style="height:75px;">
-                                <div class="ms-3 mt-3">
-                                    <a href="#">
-                                        <h3>Asteroids telescope</h3>
-                                    </a>
-                                    <p>02 Hours ago</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </div>
+          <p class="mt-4 para">
+            MCSE boot camps have its supporters and its detractors. Some people
+            do not understand why you should have to spend money on boot camp
+            when you can get the MCSE study materials yourself at a fraction of
+            the camp price. However, who has the willpower
+          </p>
+          <p class="para">
+            MCSE boot camps have its supporters and its detractors. Some people
+            do not understand why you should have to spend money on boot camp
+            when you can get the MCSE study materials yourself at a fraction of
+            the camp price. However, who has the willpower to actually sit
+            through a self-imposed MCSE training. who has the willpower to
+            actually
+          </p>
+          <div class="line2"></div>
+          <div
+            class="mt-3 d-flex align-items-center justify-content-between icon"
+          >
+            <div class="d-flex align-items-center">
+              <i class="fa-solid fa-heart"></i>
+              <span class="ms-3">Lily and 4 people like this</span>
             </div>
+            <div class="d-flex gap-3">
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-solid fa-globe"></i>
+              <i class="fa-brands fa-youtube"></i>
+            </div>
+          </div>
         </div>
+        <div class="col-lg-4">
+          <div class="rightside bg py-3">
+            <div class="first">
+              <div style="width: 80%; margin: auto">
+                <h4 class="cat">Recent Post</h4>
+                <div class="line mt-3"></div>
+                <div class="media mt-4 d-flex g-2">
+                  <img
+                    src="imgs/s1.jpg"
+                    class="img-fluid"
+                    style="height: 75px"
+                  />
+                  <div class="ms-3 mt-3">
+                    <a href="#">
+                      <h3>From life was you fish...</h3>
+                    </a>
+                    <p>January 12, 2019</p>
+                  </div>
+                </div>
+                <div class="media mt-4 d-flex g-2">
+                  <img
+                    src="imgs/s2.png"
+                    class="img-fluid"
+                    style="height: 75px"
+                  />
+                  <div class="ms-3 mt-3">
+                    <a href="#">
+                      <h3>The Amazing Hubble</h3>
+                    </a>
+                    <p>02 Hours ago</p>
+                  </div>
+                </div>
+                <div class="media mt-4 d-flex g-2">
+                  <img
+                    src="imgs/s3.jpg"
+                    class="img-fluid"
+                    style="height: 75px"
+                  />
+                  <div class="ms-3 mt-3">
+                    <a href="#">
+                      <h3>Astronomy Or Astrology</h3>
+                    </a>
+                    <p>02 Hours ago</p>
+                  </div>
+                </div>
+                <div class="media mt-4 d-flex g-2">
+                  <img
+                    src="imgs/s4.jpg"
+                    class="img-fluid"
+                    style="height: 75px"
+                  />
+                  <div class="ms-3 mt-3">
+                    <a href="#">
+                      <h3>Asteroids telescope</h3>
+                    </a>
+                    <p>02 Hours ago</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="container pb-5 px-5">
-        <div class="row">
-            <div class="col-lg-8 lil position-relative pt-5">
-                <div class="d-flex flex-column flex-md-row justify-content-between w-100 align-items-center gap-3">
-                    <div class="d-flex align-items-center">
-                        <div class="position-relative short">
-                            <img src="imgs/2.jpg" class="img-fluid hover-image">
-                            <i class="fa-solid fa-arrow-left hover-icon"></i>
-                        </div>
-                        <div class="d-flex flex-column">
-                            <p class="ms-3 mb-1 and">Prev Post</p>
-                            <h4 class="ms-3 mb-0 or">Space The Final Frontier</h4>
-                        </div>
-                    </div>
-                    <div class="d-flex align-items-center text-end">
-                        <div class="d-flex flex-column">
-                            <p class="mb-1 and">Next Post</p>
-                            <h4 class="mb-0 or">Telescopes 101</h4>
-                        </div>
-                        <div class="position-relative short ms-3">
-                            <img src="imgs/cup.webp" class="img-fluid hover-image">
-                            <i class="fa-solid fa-arrow-right hover-icon right-icon"></i>
-                        </div>
-                    </div>
-                </div>
-                <div class="line mt-5"></div>
+      <div class="row">
+        <div class="col-lg-8 lil position-relative pt-5">
+          <div
+            class="d-flex flex-column flex-md-row justify-content-between w-100 align-items-center gap-3"
+          >
+            <div class="d-flex align-items-center">
+              <div class="position-relative short">
+                <img src="imgs/2.jpg" class="img-fluid hover-image" />
+                <i class="fa-solid fa-arrow-left hover-icon"></i>
+              </div>
+              <div class="d-flex flex-column">
+                <p class="ms-3 mb-1 and">Prev Post</p>
+                <h4 class="ms-3 mb-0 or">Space The Final Frontier</h4>
+              </div>
             </div>
-            <div class="col-lg-4">
-                <div class="rightside bg  py-3 mt-4 mt-lg-0">
-                    <div class="first">
-                        <div style="width: 80%; margin: auto;">
-                            <h4 class="cat">Tag Clouds</h4>
-                            <div class="line mt-3"></div>
-                            <ul class="list list-unstyled mt-4">
-                                <div class="d-flex gap-2">
-                                    <li><a href="#">project</a></li>
-                                    <li><a href="#">love</a></li>
-                                    <li><a href="#">technology</a></li>
-                                </div>
-                                <div class="d-flex gap-2 mt-2">
-                                    <li><a href="#">travel</a></li>
-                                    <li><a href="#">restaurant</a></li>
-                                </div>
-                                <div class="d-flex gap-2 mt-2">
-                                    <li><a href="#">lifestyle</a></li>
-                                    <li><a href="#">design</a></li>
-                                </div>
-                                <li class="mt-2"><a href="#">illustration</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
+            <div class="d-flex align-items-center text-end">
+              <div class="d-flex flex-column">
+                <p class="mb-1 and">Next Post</p>
+                <h4 class="mb-0 or">Telescopes 101</h4>
+              </div>
+              <div class="position-relative short ms-3">
+                <img src="imgs/cup.webp" class="img-fluid hover-image" />
+                <i class="fa-solid fa-arrow-right hover-icon right-icon"></i>
+              </div>
             </div>
+          </div>
+          <div class="line mt-5"></div>
         </div>
+        <div class="col-lg-4">
+          <div class="rightside bg py-3 mt-4 mt-lg-0">
+            <div class="first">
+              <div style="width: 80%; margin: auto">
+                <h4 class="cat">Tag Clouds</h4>
+                <div class="line mt-3"></div>
+                <ul class="list list-unstyled mt-4">
+                  <div class="d-flex gap-2">
+                    <li><a href="#">project</a></li>
+                    <li><a href="#">love</a></li>
+                    <li><a href="#">technology</a></li>
+                  </div>
+                  <div class="d-flex gap-2 mt-2">
+                    <li><a href="#">travel</a></li>
+                    <li><a href="#">restaurant</a></li>
+                  </div>
+                  <div class="d-flex gap-2 mt-2">
+                    <li><a href="#">lifestyle</a></li>
+                    <li><a href="#">design</a></li>
+                  </div>
+                  <li class="mt-2"><a href="#">illustration</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
     <div class="container px-5">
-        <div class="row">
-            <div class="col-lg-8 bg2 py-4">
-                <div class="d-flex round mt-4">
-                    <img src="imgs/p1.jpg" style="width:100px; height:100px; border-radius: 50%;" class="ms-5">
-                    <div class="d-flex flex-column">
-                        <h4 class="ms-4 mt-2">Harvard milan</h4>
-                        <p class="ms-4">Second divided from form fish beast made. Every of seas all gathered use
-                            saying you're, he our dominion twon Second divided from</p>
-                    </div>
-                </div>
+      <div class="row">
+        <div class="col-lg-8 bg2 py-4">
+          <div class="d-flex round mt-4">
+            <img
+              src="imgs/p1.jpg"
+              style="width: 100px; height: 100px; border-radius: 50%"
+              class="ms-5"
+            />
+            <div class="d-flex flex-column">
+              <h4 class="ms-4 mt-2">Harvard milan</h4>
+              <p class="ms-4">
+                Second divided from form fish beast made. Every of seas all
+                gathered use saying you're, he our dominion twon Second divided
+                from
+              </p>
             </div>
-            <div class="col-lg-4">
-                <div class="rightside bg">
-                    <div class="first">
-                        <div style="width: 80%; margin: auto;">
-                            <h4 class="cat">Instagram Feeds</h4>
-                            <div class="line mt-3"></div>
-                            <div class="last mt-4">
-                                <div class="d-flex gap-3">
-                                    <img src="imgs/m1.jpg" class="img-fluid">
-                                    <img src="imgs/b2.jpg" class="img-fluid">
-                                    <img src="imgs/m2.jpg" class="img-fluid">
-                                </div>
-                                <div class="d-flex gap-3 mt-3">
-                                    <img src="imgs/m3.jpg" class="img-fluid">
-                                    <img src="imgs/m4.jpg" class="img-fluid">
-                                    <img src="imgs/m5.jpg" class="img-fluid">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+        <div class="col-lg-4">
+          <div class="rightside bg">
+            <div class="first">
+              <div style="width: 80%; margin: auto">
+                <h4 class="cat">Instagram Feeds</h4>
+                <div class="line mt-3"></div>
+                <div class="last mt-4">
+                  <div class="d-flex gap-3">
+                    <img src="imgs/m1.jpg" class="img-fluid" />
+                    <img src="imgs/b2.jpg" class="img-fluid" />
+                    <img src="imgs/m2.jpg" class="img-fluid" />
+                  </div>
+                  <div class="d-flex gap-3 mt-3">
+                    <img src="imgs/m3.jpg" class="img-fluid" />
+                    <img src="imgs/m4.jpg" class="img-fluid" />
+                    <img src="imgs/m5.jpg" class="img-fluid" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="container py-5 px-5">
-        <div class="row">
-            <div class="col-lg-8 end">
-                <h4>05 Comments</h4>
+      <div class="row">
+        <div class="col-lg-8 end">
+          <h4>05 Comments</h4>
 
-                <div class="mt-4 d-flex">
-                    <img src="imgs/p2.jpg" style="height:80px; width:80px; border-radius: 50%;">
-                    <div class="ms-3 comment">
-                        <p class="mb-2">
-                            Multiply sea night grass fourth day sea lesser rule open subdue female fill which them
-                            Blessed,
-                            give fill lesser bearing multiply sea night grass fourth day sea lesser
-                        </p>
-                        <div class="d-flex justify-content-between align-items-center">
-                            <div>
-                                <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
-                                <span>December 4, 2017 at 3:12 pm</span>
-                            </div>
-                            <button>REPLY</button>
-                        </div>
-                    </div>
+          <div class="mt-4 d-flex">
+            <img
+              src="imgs/p2.jpg"
+              style="height: 80px; width: 80px; border-radius: 50%"
+            />
+            <div class="ms-3 comment">
+              <p class="mb-2">
+                Multiply sea night grass fourth day sea lesser rule open subdue
+                female fill which them Blessed, give fill lesser bearing
+                multiply sea night grass fourth day sea lesser
+              </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
+                  <span>December 4, 2017 at 3:12 pm</span>
                 </div>
-                <div class="mt-5 d-flex">
-                    <img src="imgs/p3.png" style="height:80px; width:80px; border-radius: 50%;">
-                    <div class="ms-3 comment">
-                        <p class="mb-2">
-                            Multiply sea night grass fourth day sea lesser rule open subdue female fill which them
-                            Blessed,
-                            give fill lesser bearing multiply sea night grass fourth day sea lesser
-                        </p>
-                        <div class="d-flex justify-content-between align-items-center">
-                            <div>
-                                <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
-                                <span>December 4, 2017 at 3:12 pm</span>
-                            </div>
-                            <button>REPLY</button>
-                        </div>
-                    </div>
+                <button>REPLY</button>
+              </div>
+            </div>
+          </div>
+          <div class="mt-5 d-flex">
+            <img
+              src="imgs/p3.png"
+              style="height: 80px; width: 80px; border-radius: 50%"
+            />
+            <div class="ms-3 comment">
+              <p class="mb-2">
+                Multiply sea night grass fourth day sea lesser rule open subdue
+                female fill which them Blessed, give fill lesser bearing
+                multiply sea night grass fourth day sea lesser
+              </p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
+                  <span>December 4, 2017 at 3:12 pm</span>
                 </div>
-                <div class="mt-5 d-flex">
-                    <img src="imgs/p4.png" style="height:80px; width:80px; border-radius: 50%;">
-                    <div class="ms-3 comment">
-                        <p class="mb-2">
-                            Multiply sea night grass fourth day sea lesser rule open subdue female fill which them
-                            Blessed,
-                            give fill lesser bearing multiply sea night grass fourth day sea lesser
-                        </p>
+                <button>REPLY</button>
+              </div>
+            </div>
+          </div>
+          <div class="mt-5 d-flex">
+            <img
+              src="imgs/p4.png"
+              style="height: 80px; width: 80px; border-radius: 50%"
+            />
+            <div class="ms-3 comment">
+              <p class="mb-2">
+                Multiply sea night grass fourth day sea lesser rule open subdue
+                female fill which them Blessed, give fill lesser bearing
+                multiply sea night grass fourth day sea lesser
+              </p>
 
-                        <div class="d-flex justify-content-between align-items-center">
-                            <div>
-                                <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
-                                <span>December 4, 2017 at 3:12 pm</span>
-                            </div>
-                            <button>REPLY</button>
-                        </div>
-                    </div>
+              <div class="d-flex justify-content-between align-items-center">
+                <div>
+                  <a href="#" class="text-decoration-none me-2">Emilly Blunt</a>
+                  <span>December 4, 2017 at 3:12 pm</span>
                 </div>
+                <button>REPLY</button>
+              </div>
             </div>
-            <div class="col-lg-4 mt-5">
-                <div class="rightside bg py-5">
-                    <div class="first">
-                        <form action="#">
-                            <div style="width: 80%; margin: auto;">
-                                <h4 class="cat">Newsletter</h4>
-                                <div class="line mt-3"></div>
-                                <input type="text" class="form-control mt-5" placeholder="Enter Email">
-                                <button class="btn1 w-100 mt-3" type="button">SEARCH</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+        <div class="col-lg-4 mt-5">
+          <div class="rightside bg py-5">
+            <div class="first">
+              <form action="#">
+                <div style="width: 80%; margin: auto">
+                  <h4 class="cat">Newsletter</h4>
+                  <div class="line mt-3"></div>
+                  <input
+                    type="text"
+                    class="form-control mt-5"
+                    placeholder="Enter Email"
+                  />
+                  <button class="btn1 w-100 mt-3" type="button">SEARCH</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="container py-5 px-5">
-        <div class="row">
-            <div class="col-lg-8">
-                <h4 class="cat">Leave a Reply</h4>
-                <form>
-                    <div class="mb-3 mt-3">
-                        <textarea class="form-control rounded-0" rows="8" id="comment" name="text"
-                            placeholder="Write comment"></textarea>
-                    </div>
-                    <div class="mb-3 mt-3 d-flex justify-content-between">
-                        <input type="text" class="form-control rounded-0 me-2 w-50" id="name" placeholder="Name">
-                        <input type="email" class="form-control rounded-0 ms-2 w-50" id="email"
-                            placeholder="Enter email">
-                    </div>
-                    <div class="mb-3 mt-3">
-                        <input type="name" class="form-control rounded-0 me-2" id="name" placeholder="Website">
-                    </div>
-                    <div class="mb-3 mt-3">
-                        <button class="btn1 mt-3" type="button">SEND MESSAGE</button>
-                    </div>
-                </form>
+      <div class="row">
+        <div class="col-lg-8">
+          <h4 class="cat">Leave a Reply</h4>
+          <form>
+            <div class="mb-3 mt-3">
+              <textarea
+                class="form-control rounded-0"
+                rows="8"
+                id="comment"
+                name="text"
+                placeholder="Write comment"
+              ></textarea>
             </div>
+            <div class="mb-3 mt-3 d-flex justify-content-between">
+              <input
+                type="text"
+                class="form-control rounded-0 me-2 w-50"
+                id="name"
+                placeholder="Name"
+              />
+              <input
+                type="email"
+                class="form-control rounded-0 ms-2 w-50"
+                id="email"
+                placeholder="Enter email"
+              />
+            </div>
+            <div class="mb-3 mt-3">
+              <input
+                type="name"
+                class="form-control rounded-0 me-2"
+                id="name"
+                placeholder="Website"
+              />
+            </div>
+            <div class="mb-3 mt-3">
+              <button class="btn1 mt-3" type="button">SEND MESSAGE</button>
+            </div>
+          </form>
         </div>
+      </div>
     </div>
     <script src="assets/js/bootstrap.bundle.min.js"></script>
-</body>
-
+  </body>
 </html>
